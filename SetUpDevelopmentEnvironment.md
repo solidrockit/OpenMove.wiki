@@ -17,9 +17,10 @@ There are several configuration files stored in opentripplanner-graph-builder/gr
 ## Configure the web app
 Before starting the server the webapp has to be configured to indicate the location of the generated graph. Instructions for this configuration are available in [OpenTripPlanner wiki](https://github.com/openplans/OpenTripPlanner/wiki/ConfiguringTheWebapp).
 
-The path in this configuration file must be the one specified in line 49 of opentripplanner-build-graph configuration module + "graph.obj". Example:
+The path in this configuration file must be the one specified in line 49 of opentripplanner-build-graph configuration module. Example:
 
-`<?xml version="1.0" encoding="UTF-8"?>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
 
@@ -41,7 +42,8 @@ The path in this configuration file must be the one specified in line 49 of open
         -->
 	</bean>
 	
-</beans>`
+</beans>
+```
 
 
 
