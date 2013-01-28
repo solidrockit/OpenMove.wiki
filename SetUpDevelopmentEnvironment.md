@@ -30,7 +30,7 @@ The path in this configuration file must be the one specified in line 49 of open
 
     <!-- specify a GraphService, configuring the path to the serialized Graphs -->
 	<bean id="graphService" class="org.opentripplanner.routing.impl.GraphServiceImpl">
-		<property name="path" value="/home/aitzol/otp/graph-bundle" />
+		<property name="path" value="/home/user/otp/graph-bundle" />
         <!-- other optional properties for multiple graph registration -->
         <!-- 
         <property name="defaultRouterId" value="pdx" />
