@@ -12,7 +12,7 @@ Before starting the server the graph with transit data must be generated. We hav
 * Line 40: Replace {graphPath} with path to the generated graph (same as in line 49).
 
 There are several configuration files stored in opentripplanner-graph-builder/graph_config:
-* grapth_vitoriagasteiz.xml: Configuration files to generate graph with Vitoria-Gasteiz transit data.
+* graph_vitoriagasteiz.xml: Configuration files to generate graph with Vitoria-Gasteiz transit data.
 * local_gtfs.xml: Configuration files to generate a graph based on custom GTFS file. This file is stored locally and its path must be changed in line 14. Several ZIP files with GTFS data are available in Owncloud.
 
 ## Configure the web app
