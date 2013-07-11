@@ -14,6 +14,13 @@ Before starting the server the graph with transit data must be generated. We hav
 There are several configuration files stored in opentripplanner-graph-builder/graph_config:
 * graph_vitoriagasteiz.xml: Configuration files to generate graph with Vitoria-Gasteiz transit data.
 * local_gtfs.xml: Configuration files to generate a graph based on custom GTFS file. This file is stored locally and its path must be changed in line 14. Several ZIP files with GTFS data are available in Owncloud.
+* araba_gtfs_config.xml: Configuration file with local GTFS files with transit data in the province of Alava. The GTFS files can be downloaded from Owncloud and paths in the XML have to be reviewed.
+* bizkaia_gtfs_config.xml: Configuration file with local GTFS files with transit data in the province of Bizkaia. The GTFS files can be downloaded from Owncloud and paths in the XML have to be reviewed.
+* gipuzkoa_gtfs_config.xml: Configuration file with local GTFS files with transit data in the province of Gipuzkoa. The GTFS files can be downloaded from Owncloud and paths in the XML have to be reviewed.
+
+Running "opentripplanner-graph-builder" can be memory consuming, specially in case of large graphs (gipuzkoa_gtfs_config.xml and bizkaia_gtfs_config.xml). It is recommended to set a "large" amount of memory for the JVM when running the graph builder.
+
+To do so, go to Running Configurations in Eclipse, and choose "Arguments" tab in opentripplanner-graph-builder run configuration and add "-Xmx1500m" to VM arguments field.
 
 ## Configure the web app
 Before starting the server the webapp has to be configured to indicate the location of the generated graph. Instructions for this configuration are available in [OpenTripPlanner wiki](https://github.com/openplans/OpenTripPlanner/wiki/ConfiguringTheWebapp).
