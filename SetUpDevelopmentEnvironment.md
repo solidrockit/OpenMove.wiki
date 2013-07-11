@@ -52,6 +52,9 @@ The path in this configuration file must be the one specified in line 49 of open
 	
 </beans>
 ```
+## Running the webapp with large graphs
+
+Similar to opentripplanner-graph-builder, dealing with large graphs can be memory consuming. If new memory settings are not set, a Java OutOfMemory exception may appear. To avoid it, set a new memory limit for JVM by openning Run Configurations in Eclipse and adding "-Xmx1500m" to "VM arguments" field in "Arguments tab". 1500m especifies 1500MB as new memory for the JVM. Similarly, other memory sizes can be chosen.
 
 ## Troubleshooting
 
