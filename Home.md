@@ -2,4 +2,4 @@
 Todo
 
 ## Installation
-* [Set Up Development Environment](SetUpDevelopmentEnvironment)
+* [Install OpenMove Development environment](SetUpDevelopmentEnvironment)
