@@ -17,10 +17,25 @@ In this example we will have two OpenMove servers. Each server will have differe
 Of course, this is just an example. You can use any pair of region to use in OpenMove.
 
 ### Step 2.1: Download transit data
-We will 
+First, we need to download transit data for each server.
 
-### Step 2.2: fdafa
+For server 1  at least GTFS data of Tuvisa and Euskotren Tranbia will be downloaded. The file is available at [GeoEuskadi](ftp://ftp.geo.euskadi.net/cartografia/Transporte/Moveuskadi/) (Thanks to [Moveuskadi](http://moveuskadi.com/)):
+* [Tuvisa-Euskotren Tranbia](ftp://ftp.geo.euskadi.net/cartografia/Transporte/Moveuskadi/tuvisa.zip)
 
+For server2 we will download GTFS data from DBus and Lurraldebus Pesa agencies. These files are also available at [GeoEuskadi](ftp://ftp.geo.euskadi.net/cartografia/Transporte/Moveuskadi/) (Thanks to [Moveuskadi](http://moveuskadi.com/)):
+* [dBUS](ftp://ftp.geo.euskadi.net/cartografia/Transporte/Moveuskadi/dBUS.zip)
+* [Lurraldebus Pesa](ftp://ftp.geo.euskadi.net/cartografia/Transporte/Moveuskadi/LURRALDEBUS%20PESA.zip)
+
+This GTFS files are only a subset of GTFS files for each region and cover only the following cities:
+Araba/Álava region:
+* Vitoria-Gasteiz
+Gipuzkoa region:
+* Donostia/San Sebastián
+* Debagoiena district
+
+However, this GTFS files should be enough to test OpenMove's distributed capabilities. Optionally, other GTFS files can also be downloaded to improve the graph's coverage of both regions. See [[OptionalGTFSFiles]]
+
+### Step 2.2: Build graphs
 
 Before starting the server the graph with transit data must be generated. We have some configuration files with sample data. The paths in this files must be changed before running the opentripplaner-build-graph module:
 * Line 30: Path to OpenStreetMap cache
