@@ -36,8 +36,12 @@ Gipuzkoa region:
 However, this GTFS files should be enough to test OpenMove's distributed capabilities. Optionally, other GTFS files can also be downloaded to improve the graph's coverage of both regions. See [[OptionalGTFSFiles]]
 
 ### Step 2.2: Build graphs
+Before starting the server, the graph with transit data must be generated. The instructions below are based on [GraphBuilder](https://github.com/opentripplanner/OpenTripPlanner/wiki/GraphBuilder) instructions in OpenTripPlanner's wiki.
 
-Before starting the server the graph with transit data must be generated. We have some configuration files with sample data. The paths in this files must be changed before running the opentripplaner-build-graph module:
+The graph builder needs a configuration file in order to build the graph. This configuration file will change from server to server. 
+
+
+We have some configuration files with sample data. The paths in this files must be changed before running the opentripplaner-build-graph module:
 * Line 30: Path to OpenStreetMap cache
 * Line 49: Path to OpenTripPlanner graph to be generated.
 * Line 40: Replace {graphPath} with path to the generated graph (same as in line 49).
