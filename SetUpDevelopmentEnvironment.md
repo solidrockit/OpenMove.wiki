@@ -1,13 +1,27 @@
 # Set up a Development Environment
 
-## Initial steps
+## Step 1: Set up OpenMove in Eclipse
 The initial steps for setting up a development environments must follow the instructions found in OpenTripPlanner wiki:
 * [OpenTripPlanner installation](https://github.com/openplans/OpenTripPlanner/wiki/Install).
 * [Getting Started with Eclipse](https://github.com/opentripplanner/OpenTripPlanner/wiki/GettingStartedEclipse)
 
 Take in account when following this instructions, the repository that has to be cloned differs. Our respository's URI is: https://github.com/solidrockit/OpenMove.git. Remember to use this instead of OpenTripPlanner's git repository.
 
-## Build the transit and street graph
+## Step 2: Build the transit and street graph
+After setting up a development environment with Eclipse for OpenMove, a graph must be generated before starting a OpenMove. We need at least 2 OpenMove servers running to test distributed rote search.
+
+In this example we will have two OpenMove servers. Each server will have different GTFS data depending on the region covered by each of them:
+* Server 1: [Araba/Álava region](http://en.wikipedia.org/wiki/%C3%81lava)
+* Server 2: [Gipuzkoa region](http://en.wikipedia.org/wiki/Gipuzkoa)
+
+Of course, this is just an example. You can use any pair of region to use in OpenMove.
+
+### Step 2.1: Download transit data
+We will 
+
+### Step 2.2: fdafa
+
+
 Before starting the server the graph with transit data must be generated. We have some configuration files with sample data. The paths in this files must be changed before running the opentripplaner-build-graph module:
 * Line 30: Path to OpenStreetMap cache
 * Line 49: Path to OpenTripPlanner graph to be generated.
