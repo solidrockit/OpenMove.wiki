@@ -38,7 +38,11 @@ However, this GTFS files should be enough to test OpenMove's distributed capabil
 ### Step 2.2: Build graphs
 Before starting the server, the graph with transit data must be generated. The instructions below are based on [GraphBuilder](https://github.com/opentripplanner/OpenTripPlanner/wiki/GraphBuilder) instructions in OpenTripPlanner's wiki.
 
-The graph builder needs a configuration file in order to build the graph. This configuration file will change from server to server. 
+The graph builder needs some configuration files in order to build the graph:
+** Graph builder configuration file: Used by opentripplanner-graph-builder to build the graph
+** Shared vertex configuration file: Used by OpenMove to identify nodes (stations) shared by two neighbour OpenMove servers.
+
+The content of these configuration files will change from server to server. 
 
 
 We have some configuration files with sample data. The paths in this files must be changed before running the opentripplaner-build-graph module:
