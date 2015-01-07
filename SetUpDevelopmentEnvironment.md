@@ -54,6 +54,7 @@ The content of these configuration files will change from server to server. In t
  1) Neighbour server: Araba/Álava region
  2) Shared vertex (shared stop): Vitoria-Gasteiz bus station (located in Araba/Álava)
 
+
 The file of shared vertex for Araba/Álava OpenMove server will look like:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -80,18 +81,18 @@ The file of shared vertex for Gipuzkoa OpenMove server will look like:
 
 Fields for each entity:
 * Server:
-- globalId: Global identificator for the neighbouring server. This identificator will be unique for each OpenMove server deployed.
-- id: Identificator for the neighbouring server. This identificator will be unique for each neighbouring OpenMove server which are neighbour of each deployment.
- - serviceUrl: URL for neighbouring server frontend
- - url: Neighbouring server's API's endpoint
+    - globalId: Global identificator for the neighbouring server. This identificator will be unique for each OpenMove server deployed.
+    - id: Identificator for the neighbouring server. This identificator will be unique for each neighbouring OpenMove server which are neighbour of each deployment.
+    - serviceUrl: URL for neighbouring server frontend
+    - url: Neighbouring server's API's endpoint
 
 * Shared vertex (shared stop):
-- code: Stop's code (copy from GTFS file)
-- id: Stop's identificator (copy from GTFS file)
-- lat: Stop's latitude (copy from GTFS file)
-- lon: Stop's longitude (copy from GTFS file)
-- localStop: Specifies if the shared vertex in geographically located in the area covered by the server. If that's the case, the stop should have the parameter localStop="localStop". If not, this parameter should be ignored.
-- name: Stop's name (copy from GTFS file)
+    - code: Stop's code (copy from GTFS file)
+    - id: Stop's identificator (copy from GTFS file)
+    - lat: Stop's latitude (copy from GTFS file)
+    - lon: Stop's longitude (copy from GTFS file)
+    - localStop: Specifies if the shared vertex in geographically located in the area covered by the server. If that's the case, the stop should have the parameter localStop="localStop". If not, this parameter should be ignored.
+    - name: Stop's name (copy from GTFS file)
 
  
 
