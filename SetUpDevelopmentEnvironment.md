@@ -42,7 +42,7 @@ The graph builder needs some configuration files in order to build the graph:
 * Shared vertex configuration file: Used by OpenMove to identify nodes (stations) shared by two neighbour OpenMove servers.
 * Graph builder configuration file: Used by opentripplanner-graph-builder to build the graph
 
-### Step 2.2.1: Shared vertex configuration file
+#### Step 2.2.1: Shared vertex configuration file
 OpenMove requires a list of shared vertex, which identify the stops shared by each pair of OpenMove servers that will be used as transfer points for routes covering both servers. This XML file stores data about all neighbour OpenMove server that our OpenMove server will be working together with and the stops shared between them.
 
 The content of these configuration files will change from server to server. In the example, the configuration should look similar to this:
@@ -53,31 +53,6 @@ The content of these configuration files will change from server to server. In t
 * OpenMove server for Gipuzkoa region:
     * Neighbour server: Araba/Álava region
     * Shared vertex (shared stop): Vitoria-Gasteiz bus station (located in Araba/Álava)
-
-
-The file of shared vertex for Araba/Álava OpenMove server will look like:
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<servers>
-	<server globalId="SS" id="SS" name="Gipuzkoa" serviceUrl="http://192.168.111.173:8080" url="http://192.168.111.173:8080/opentripplanner-webapp">
-	<nodes>
-		<node code="" id="1415" lat="42.8497850354" localStop="localStop" lon="-2.66607905601" name="Estacion Vitoria, Los Herran Vitoria - Gasteiz" />
-		</nodes>
-	</server>
-</servers>
-```
-
-The file of shared vertex for Gipuzkoa OpenMove server will look like:
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<servers>
-	<server globalId="SS" id="SS" name="Gipuzkoa" serviceUrl="http://192.168.111.173:8080" url="http://192.168.111.173:8080/opentripplanner-webapp">
-	<nodes>
-		<node code="" id="1415" lat="42.8497850354" localStop="localStop" lon="-2.66607905601" name="Estacion Vitoria, Los Herran Vitoria - Gasteiz" />
-		</nodes>
-	</server>
-</servers>
-```
 
 Fields for each entity:
 * Server:
@@ -93,6 +68,33 @@ Fields for each entity:
     - lon: Stop's longitude (copy from GTFS file)
     - localStop: Specifies if the shared vertex in geographically located in the area covered by the server. If that's the case, the stop should have the parameter localStop="localStop". If not, this parameter should be ignored.
     - name: Stop's name (copy from GTFS file)
+
+The file of shared vertex for Araba/Álava OpenMove server should look similar to:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<servers>
+	<server globalId="SS" id="SS" name="Gipuzkoa" serviceUrl="http://192.168.111.173:8080" url="http://192.168.111.173:8080/opentripplanner-webapp">
+	<nodes>
+		<node code="" id="1415" lat="42.8497850354" localStop="localStop" lon="-2.66607905601" name="Estacion Vitoria, Los Herran Vitoria - Gasteiz" />
+		</nodes>
+	</server>
+</servers>
+```
+
+The file of shared vertex for Gipuzkoa OpenMove server should be similar to:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<servers>
+	<server globalId="SS" id="SS" name="Gipuzkoa" serviceUrl="http://192.168.111.173:8080" url="http://192.168.111.173:8080/opentripplanner-webapp">
+	<nodes>
+		<node code="" id="1415" lat="42.8497850354" localStop="localStop" lon="-2.66607905601" name="Estacion Vitoria, Los Herran Vitoria - Gasteiz" />
+		</nodes>
+	</server>
+</servers>
+```
+
+#### Step 2.2.1: Graph builder configuration file
+TODO
 
  
 
