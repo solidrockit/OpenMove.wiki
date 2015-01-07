@@ -48,11 +48,11 @@ OpenMove requires a list of shared vertex, which identify the stops shared by ea
 The content of these configuration files will change from server to server. In the example, the configuration should look similar to this:
 
 * OpenMove server for Araba/Álava region:
- 1) Neighbour server: Gipuzkoa OpenMove Server
- 2) Shared vertex (shared stop): Vitoria-Gasteiz bus station (located in Araba/Álava)
+    * Neighbour server: Gipuzkoa OpenMove Server
+    * Shared vertex (shared stop): Vitoria-Gasteiz bus station (located in Araba/Álava)
 * OpenMove server for Gipuzkoa region:
- 1) Neighbour server: Araba/Álava region
- 2) Shared vertex (shared stop): Vitoria-Gasteiz bus station (located in Araba/Álava)
+    * Neighbour server: Araba/Álava region
+    * Shared vertex (shared stop): Vitoria-Gasteiz bus station (located in Araba/Álava)
 
 
 The file of shared vertex for Araba/Álava OpenMove server will look like:
