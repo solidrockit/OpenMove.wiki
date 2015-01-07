@@ -45,7 +45,7 @@ The graph builder needs some configuration files in order to build the graph:
 ### Step 2.2.1: Shared vertex configuration file
 OpenMove requires a list of shared vertex, which identify the stops shared by each pair of OpenMove servers that will be used as transfer points for routes covering both servers. This XML file stores data about all neighbour OpenMove server that our OpenMove server will be working together with and the stops shared between them.
 
-In the example, the configuration will be different for each server:
+The content of these configuration files will change from server to server. In the example, the configuration should look similar to this:
 
 * OpenMove server for Araba/Álava region:
  1) Neighbour server: Gipuzkoa OpenMove Server
@@ -56,6 +56,7 @@ In the example, the configuration will be different for each server:
 
 The file of shared vertex for Araba/Álava OpenMove server will look like:
 ```
+<?xml version="1.0" encoding="UTF-8"?>
 <servers>
 	<server globalId="SS" id="SS" name="Gipuzkoa" serviceUrl="http://192.168.111.173:8080" url="http://192.168.111.173:8080/opentripplanner-webapp">
 	<nodes>
@@ -65,7 +66,34 @@ The file of shared vertex for Araba/Álava OpenMove server will look like:
 </servers>
 ```
 
-The content of these configuration files will change from server to server. 
+The file of shared vertex for Gipuzkoa OpenMove server will look like:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<servers>
+	<server globalId="SS" id="SS" name="Gipuzkoa" serviceUrl="http://192.168.111.173:8080" url="http://192.168.111.173:8080/opentripplanner-webapp">
+	<nodes>
+		<node code="" id="1415" lat="42.8497850354" localStop="localStop" lon="-2.66607905601" name="Estacion Vitoria, Los Herran Vitoria - Gasteiz" />
+		</nodes>
+	</server>
+</servers>
+```
+
+Fields for each entity:
+* Server:
+- globalId: Global identificator for the neighbouring server. This identificator will be unique for each OpenMove server deployed.
+- id: Identificator for the neighbouring server. This identificator will be unique for each neighbouring OpenMove server which are neighbour of each deployment.
+ - serviceUrl: URL for neighbouring server frontend
+ - url: Neighbouring server's API's endpoint
+
+* Shared vertex (shared stop):
+- code: Stop's code (copy from GTFS file)
+- id: Stop's identificator (copy from GTFS file)
+- lat: Stop's latitude (copy from GTFS file)
+- lon: Stop's longitude (copy from GTFS file)
+- localStop: Specifies if the shared vertex in geographically located in the area covered by the server. If that's the case, the stop should have the parameter localStop="localStop". If not, this parameter should be ignored.
+- name: Stop's name (copy from GTFS file)
+
+ 
 
 
 We have some configuration files with sample data. The paths in this files must be changed before running the opentripplaner-build-graph module:
